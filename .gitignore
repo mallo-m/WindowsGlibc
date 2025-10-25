@@ -1,0 +1,6 @@
+winls.exe
+.o
+.o/*
+*.swp
+*.bak
+
