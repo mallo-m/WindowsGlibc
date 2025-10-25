@@ -1,0 +1,11 @@
+CompileFlags:
+  Add:
+    - "-I./sys-includes"
+    - "-I./../sys-includes"
+    - "-I./../../sys-includes"
+    - "-I./../../../sys-includes"
+    - "-I./includes"
+    - "-I./../includes"
+    - "-I./../../includes"
+    - "-I./../../../includes"
+
